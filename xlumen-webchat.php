@@ -2,7 +2,7 @@
 /**
  * Plugin Name:       xLumen Webchat
  * Description:       Adds the xLumen site widget (Webchat and WhatsApp) to your site. Paste the site widget key from xLumen and the widget shows up on every public page.
- * Version:           2.4.0
+ * Version:           2.4.1
  * Requires at least: 6.3
  * Requires PHP:      7.4
  * Author:            AG21
@@ -16,9 +16,14 @@
 defined( 'ABSPATH' ) || exit;
 
 /**
- * Plugin version. It is also the version of the Webchat widget the plugin loads.
+ * Plugin version.
  */
-define( 'XLUMEN_WEBCHAT_VERSION', '2.4.0' );
+define( 'XLUMEN_WEBCHAT_PLUGIN_VERSION', '2.4.1' );
+
+/**
+ * Version of the Webchat widget the plugin loads (`<base>/v<version>/loader.js`), independent of the plugin version.
+ */
+define( 'XLUMEN_WEBCHAT_WIDGET_VERSION', '2.4.0' );
 
 /**
  * Name of the option that stores the site widget key.

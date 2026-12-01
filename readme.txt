@@ -4,7 +4,7 @@ Tags: webchat, live chat, whatsapp, customer support, widget
 Requires at least: 6.3
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 2.4.0
+Stable tag: 2.4.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -67,6 +67,9 @@ The plugin itself does not collect data and makes no requests of its own; it onl
 * Privacy policy: https://docs.xlumen.com.br/termos-e-politicas/anexo-i-politica-de-privacidade/
 
 == Changelog ==
+
+= 2.4.1 =
+* The plugin version no longer follows the Webchat widget version. Still uses Webchat widget 2.4.0.
 
 = 2.4.0 =
 * Uses Webchat widget 2.4.0.

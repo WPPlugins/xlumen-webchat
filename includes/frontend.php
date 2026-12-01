@@ -24,12 +24,12 @@ function xlumen_webchat_loader_base_url() {
 }
 
 /**
- * URL of the widget loader, always on the version that matches the plugin.
+ * URL of the widget loader, on the widget version pinned by the plugin.
  *
  * @return string
  */
 function xlumen_webchat_loader_url() {
-	return xlumen_webchat_loader_base_url() . '/v' . XLUMEN_WEBCHAT_VERSION . '/loader.js';
+	return xlumen_webchat_loader_base_url() . '/v' . XLUMEN_WEBCHAT_WIDGET_VERSION . '/loader.js';
 }
 
 /**
@@ -45,7 +45,7 @@ function xlumen_webchat_enqueue_widget() {
 		'xlumen-webchat',
 		esc_url_raw( xlumen_webchat_loader_url() ),
 		array(),
-		XLUMEN_WEBCHAT_VERSION,
+		XLUMEN_WEBCHAT_WIDGET_VERSION,
 		array(
 			'in_footer' => true,
 			'strategy'  => 'async',
